@@ -1,13 +1,14 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Gustavo Dev. Desenvolvedor full-stack. Sites, sistemas e APIs. Front e back, do design ao deploy." />
+<img src="./assets/banner.svg" width="100%" alt="Gustavo Dev. Desenvolvedor full-stack. Sites, sistemas e APIs, do banco ao deploy. Fundador da GDEV TECH." />
 
 <br/><br/>
 
-<a href="https://gustavodev.dev"><img src="https://img.shields.io/badge/portf%C3%B3lio-gustavodev.dev-c6f24e?style=for-the-badge&labelColor=0e120f" alt="Portfólio" /></a>
-<a href="https://www.linkedin.com/in/gustavo-barbosa-lima-341886278"><img src="https://img.shields.io/badge/linkedin-gustavo%20barbosa%20lima-c6f24e?style=for-the-badge&labelColor=0e120f" alt="LinkedIn" /></a>
-<a href="mailto:gustavo@gustavodev.dev"><img src="https://img.shields.io/badge/e--mail-gustavo%40gustavodev.dev-c6f24e?style=for-the-badge&labelColor=0e120f" alt="E-mail" /></a>
-<a href="https://gustavodev.dev/cv-gustavo-lima.pdf"><img src="https://img.shields.io/badge/cv-pdf-c6f24e?style=for-the-badge&labelColor=0e120f" alt="Currículo em PDF" /></a>
+<a href="https://gustavodev.dev"><img src="./assets/link-portfolio.svg" height="40" alt="Portfólio: gustavodev.dev" /></a>
+<a href="https://www.linkedin.com/in/gustavo-barbosa-lima-341886278"><img src="./assets/link-linkedin.svg" height="40" alt="LinkedIn" /></a>
+<a href="mailto:gustavo@gustavodev.dev"><img src="./assets/link-email.svg" height="40" alt="E-mail: gustavo@gustavodev.dev" /></a>
+<a href="https://gustavodev.dev/cv-gustavo-lima.pdf"><img src="./assets/link-cv.svg" height="40" alt="Currículo em PDF" /></a>
+<a href="https://gdevtech.com.br"><img src="./assets/link-gdev.svg" height="40" alt="GDEV TECH: gdevtech.com.br" /></a>
 
 </div>
 
@@ -15,121 +16,34 @@
 
 <img src="./assets/h-sobre.svg" width="100%" alt="01 Sobre" />
 
-<img src="./assets/personagem-digitando.webp" align="right" width="150" alt="Ilustração do Gustavo programando no notebook" />
+<img src="./assets/personagem-acenando.webp" align="right" width="110" alt="Ilustração do Gustavo acenando" />
 
-Sou o Gustavo, desenvolvedor full-stack de Palmas, no Tocantins. Programo desde os 16 e hoje cuido de sistemas do começo ao fim: modelagem do banco, API, autenticação, testes, interface e deploy.
+Sou o Gustavo, desenvolvedor full-stack de Palmas, no Tocantins. Programo desde os 16 e cuido de sistemas do começo ao fim: modelagem do banco, API, autenticação, testes, interface e deploy.
 
-No back-end trabalho com **Java (Quarkus e Spring Boot)** e Node.js. No front, **React com TypeScript**, e no mobile, **React Native com Expo**. Desde 2024 toco a **Gustavo Dev**, onde faço sites e sistemas para clientes reais, e no LinkedIn escrevo sobre JVM e performance com benchmark próprio.
+No back-end trabalho com **Java (Quarkus e Spring Boot)** e Node.js. No front, **React com TypeScript**, e no mobile, **React Native com Expo**.
 
-Quando o projeto pede site, ele não sai de template. Mas o que eu mais gosto de construir é o que fica por trás da tela.
+Em dezembro de 2026 fundei a **[GDEV TECH](https://gdevtech.com.br)**, a minha empresa de tecnologia. Aqui fica o código: dos projetos, dos experimentos e dos estudos.
 
 <br clear="right"/>
 
-<img src="./assets/h-projetos.svg" width="100%" alt="02 Projetos" />
+<img src="./assets/h-repo.svg" width="100%" alt="02 Como é um repo meu" />
 
-<p align="center">
-<a href="https://github.com/Gustavo16378/stewer-agenda-api"><img src="./assets/card-stewer-agenda.svg" width="49%" alt="Stewer Agenda, API e app de agendamento" /></a>
-<a href="https://github.com/Gustavo16378/stewer-site"><img src="./assets/card-stewer-site.svg" width="49%" alt="stewergabriel.com, site com painel de conteúdo" /></a>
-</p>
-<p align="center">
-<a href="https://github.com/Gustavo16378/arte-de-amar"><img src="./assets/card-arte-de-amar.svg" width="49%" alt="Arte de Amar, site e painel da ONG" /></a>
-<a href="https://github.com/Gustavo16378/capi-capim-dourado"><img src="./assets/card-capim-dourado.svg" width="49%" alt="Capim Dourado, 2º lugar no hackathon HackaRun 2026" /></a>
-</p>
-<p align="center">
-<img src="./assets/card-prumo.svg" width="49%" alt="Prumo, sistema para PGR conforme a NR-1, em desenvolvimento" />
-<img src="./assets/card-coado.svg" width="49%" alt="Coado, SaaS de cardápio digital para cafeterias, em desenvolvimento" />
-</p>
-<p align="center">
-<a href="https://github.com/Gustavo16378/orcamento-api"><img src="./assets/card-orcamento-api.svg" width="49%" alt="Orçamento API em Spring Boot" /></a>
-<a href="https://github.com/Gustavo16378/ecommerce-cafe-api"><img src="./assets/card-ecommerce-cafe.svg" width="49%" alt="Ecommerce Café, API em Quarkus" /></a>
-</p>
+<a href="https://github.com/Gustavo16378/stewer-agenda-api"><img src="./assets/repo.svg" width="100%" alt="Árvore do stewer-agenda-api com 66 rotas REST, 12 migrações Flyway e 302 testes JUnit 5. Em todo repo: CI a cada push, testes, banco versionado, documentação e Docker." /></a>
 
-<p align="center">
-<a href="https://github.com/Gustavo16378/buraco-negro"><img src="./assets/card-buraco-negro.svg" width="49%" alt="Buraco negro em tempo real no navegador" /></a>
-<a href="https://github.com/Gustavo16378/retomada-automato-celular"><img src="./assets/card-retomada.svg" width="49%" alt="Retomada, autômato celular" /></a>
-</p>
-<p align="center"><sub>Também por aqui: <a href="https://github.com/Gustavo16378/monte-vinhedo">monte-vinhedo</a> · <a href="https://github.com/Gustavo16378/notificacoes-api">notificacoes-api</a> · <a href="https://github.com/Gustavo16378/anonimizador-pdf">anonimizador-pdf</a> · <a href="https://github.com/Gustavo16378/freelancer-desk">freelancer-desk</a> · <a href="https://github.com/Gustavo16378/autoria">autoria</a> · <a href="https://github.com/Gustavo16378/torra-cardapio">torra-cardapio</a></sub></p>
+<img src="./assets/h-stack.svg" width="100%" alt="03 Stack" />
 
-<img src="./assets/h-processo.svg" width="100%" alt="03 Como eu trabalho" />
+<img src="./assets/stack.svg" width="100%" alt="Back: Java, Quarkus, Spring Boot, Node.js, RabbitMQ. Front: React, TypeScript, Tailwind CSS, GSAP. Mobile: React Native, Expo. Dados: PostgreSQL, MySQL, Flyway, Cloudflare D1. Infra: Docker, GitHub Actions, Cloudflare. Qualidade e IA: JUnit 5, Playwright, Vitest, Claude Code." />
 
-<img src="./assets/processo.svg" width="100%" alt="Como eu trabalho, em cinco etapas" />
+<img src="./assets/h-trajetoria.svg" width="100%" alt="04 Trajetória" />
 
-<img src="./assets/h-stack.svg" width="100%" alt="04 Stack" />
+<img src="./assets/trajetoria.svg" width="100%" alt="Trajetória de quando comecei a estudar hardware, aos 13, até a fundação da GDEV TECH, em dezembro de 2026" />
 
-<table align="center">
-  <tr>
-    <td align="right"><sub><b>BACK-END</b></sub></td>
-    <td>
-      <img src="https://img.shields.io/badge/Java-0e120f?style=for-the-badge&logo=openjdk&logoColor=c6f24e" alt="Java" />
-      <img src="https://img.shields.io/badge/Quarkus-0e120f?style=for-the-badge&logo=quarkus&logoColor=c6f24e" alt="Quarkus" />
-      <img src="https://img.shields.io/badge/Spring%20Boot-0e120f?style=for-the-badge&logo=springboot&logoColor=c6f24e" alt="Spring Boot" />
-      <img src="https://img.shields.io/badge/Node.js-0e120f?style=for-the-badge&logo=nodedotjs&logoColor=c6f24e" alt="Node.js" />
-      <img src="https://img.shields.io/badge/Hibernate-0e120f?style=for-the-badge&logo=hibernate&logoColor=c6f24e" alt="Hibernate" />
-    </td>
-  </tr>
-  <tr>
-    <td align="right"><sub><b>FRONT-END</b></sub></td>
-    <td>
-      <img src="https://img.shields.io/badge/React-0e120f?style=for-the-badge&logo=react&logoColor=c6f24e" alt="React" />
-      <img src="https://img.shields.io/badge/TypeScript-0e120f?style=for-the-badge&logo=typescript&logoColor=c6f24e" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/Angular-0e120f?style=for-the-badge&logo=angular&logoColor=c6f24e" alt="Angular" />
-      <img src="https://img.shields.io/badge/Tailwind%20CSS-0e120f?style=for-the-badge&logo=tailwindcss&logoColor=c6f24e" alt="Tailwind CSS" />
-      <img src="https://img.shields.io/badge/GSAP-0e120f?style=for-the-badge&logo=greensock&logoColor=c6f24e" alt="GSAP" />
-      <img src="https://img.shields.io/badge/Vite-0e120f?style=for-the-badge&logo=vite&logoColor=c6f24e" alt="Vite" />
-    </td>
-  </tr>
-  <tr>
-    <td align="right"><sub><b>MOBILE</b></sub></td>
-    <td>
-      <img src="https://img.shields.io/badge/React%20Native-0e120f?style=for-the-badge&logo=react&logoColor=c6f24e" alt="React Native" />
-      <img src="https://img.shields.io/badge/Expo-0e120f?style=for-the-badge&logo=expo&logoColor=c6f24e" alt="Expo" />
-    </td>
-  </tr>
-  <tr>
-    <td align="right"><sub><b>DADOS</b></sub></td>
-    <td>
-      <img src="https://img.shields.io/badge/PostgreSQL-0e120f?style=for-the-badge&logo=postgresql&logoColor=c6f24e" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/MySQL-0e120f?style=for-the-badge&logo=mysql&logoColor=c6f24e" alt="MySQL" />
-      <img src="https://img.shields.io/badge/Flyway-0e120f?style=for-the-badge&logo=flyway&logoColor=c6f24e" alt="Flyway" />
-      <img src="https://img.shields.io/badge/Cloudflare%20D1-0e120f?style=for-the-badge&logo=cloudflare&logoColor=c6f24e" alt="Cloudflare D1" />
-      <img src="https://img.shields.io/badge/RabbitMQ-0e120f?style=for-the-badge&logo=rabbitmq&logoColor=c6f24e" alt="RabbitMQ" />
-    </td>
-  </tr>
-  <tr>
-    <td align="right"><sub><b>INFRA</b></sub></td>
-    <td>
-      <img src="https://img.shields.io/badge/Docker-0e120f?style=for-the-badge&logo=docker&logoColor=c6f24e" alt="Docker" />
-      <img src="https://img.shields.io/badge/GitHub%20Actions-0e120f?style=for-the-badge&logo=githubactions&logoColor=c6f24e" alt="GitHub Actions" />
-      <img src="https://img.shields.io/badge/Cloudflare-0e120f?style=for-the-badge&logo=cloudflare&logoColor=c6f24e" alt="Cloudflare" />
-      <img src="https://img.shields.io/badge/Render-0e120f?style=for-the-badge&logo=render&logoColor=c6f24e" alt="Render" />
-      <img src="https://img.shields.io/badge/Neon-0e120f?style=for-the-badge&logo=neon&logoColor=c6f24e" alt="Neon" />
-    </td>
-  </tr>
-  <tr>
-    <td align="right"><sub><b>QUALIDADE</b></sub></td>
-    <td>
-      <img src="https://img.shields.io/badge/JUnit%205-0e120f?style=for-the-badge&logo=junit5&logoColor=c6f24e" alt="JUnit 5" />
-      <img src="https://img.shields.io/badge/Testcontainers-0e120f?style=for-the-badge&logo=testcontainers&logoColor=c6f24e" alt="Testcontainers" />
-      <img src="https://img.shields.io/badge/Vitest-0e120f?style=for-the-badge&logo=vitest&logoColor=c6f24e" alt="Vitest" />
-      <img src="https://img.shields.io/badge/Playwright-0e120f?style=for-the-badge&logo=playwright&logoColor=c6f24e" alt="Playwright" />
-      <img src="https://img.shields.io/badge/Swagger-0e120f?style=for-the-badge&logo=swagger&logoColor=c6f24e" alt="Swagger" />
-    </td>
-  </tr>
-  <tr>
-    <td align="right"><sub><b>IA</b></sub></td>
-    <td>
-      <img src="https://img.shields.io/badge/Claude%20Code-0e120f?style=for-the-badge&logo=claude&logoColor=c6f24e" alt="Claude Code" />
-      <img src="https://img.shields.io/badge/MCP-0e120f?style=for-the-badge&logo=modelcontextprotocol&logoColor=c6f24e" alt="MCP" />
-    </td>
-  </tr>
-</table>
+<img src="./assets/h-gdev.svg" width="100%" alt="05 GDEV TECH" />
 
-<img src="./assets/h-trajetoria.svg" width="100%" alt="05 Trajetória" />
-
-<img src="./assets/trajetoria.svg" width="100%" alt="Trajetória de 2023 até hoje" />
+<a href="https://gdevtech.com.br"><img src="./assets/gdev.svg" width="100%" alt="GDEV TECH: a minha empresa de tecnologia, aqui de Palmas. Sites, sistemas, apps e portais para empresas e órgãos públicos, tudo feito do zero." /></a>
 
 <div align="center">
 
-<sub>Palmas, TO · <a href="https://gustavodev.dev">gustavodev.dev</a></sub>
+<sub>Palmas, TO · <a href="https://gustavodev.dev">gustavodev.dev</a> · <a href="https://gdevtech.com.br">gdevtech.com.br</a> · <a href="https://www.instagram.com/gdevtech">@gdevtech</a></sub>
 
 </div>
