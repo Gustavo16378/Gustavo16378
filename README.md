@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/capa.svg" width="100%" alt="Gustavo Dev. Desenvolvedor full-stack. Sites, sistemas e APIs, do banco ao deploy. Fundador da GDEV TECH." />
+<img src="./assets/abertura.svg" width="100%" alt="Gustavo Dev. Desenvolvedor full-stack. Sites, sistemas e APIs, do banco ao deploy. Fundador da GDEV TECH." />
 
 <br/><br/>
 
